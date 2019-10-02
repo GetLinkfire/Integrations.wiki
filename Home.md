@@ -1,7 +1,7 @@
 Linkfire Event Attribution Documentation
 
 Data reporting by
-* File
+* [File](file reporting)
 * API
 * Embedded script
 * 3rd party affiliate programs
