@@ -9,7 +9,8 @@ Example of a Linkfire session id as a URL parameter: `https://exampledsp.com/rol
 
 The default session id parameter can be altered if it conflicts with existing parameters.
 
-## File format
+## File
+### File format
 Our preferred file formats, in order of priority, are:
 1. Parquet ([external documentation](https://parquet.apache.org))
 2. JSON
@@ -30,7 +31,7 @@ Files should be delivered to folders corresponding to the report date. Files nam
 ### Delivery destination
 [See our docs regarding S3 bucket replication and how to set it up](/GetLinkfire/Integrations/insertlinkhere)
 
-## Data schema
+## Data
 ### Principles
 1. Explicit is better than implicit
 _If something can be stated explicitly in the data schema that is much preferred over us arriving at the same result by means of deduction_ 
@@ -50,8 +51,8 @@ These are some of the events and parameters that Linkfire and its clients would 
 ### Data schema
 | Field | Required? | Expected values | Description |
 | --- | --- | --- | --- | 
-| Timestamp | Required |  |  |
-| SessionId | Required |  | |
+| Timestamp | Required |  | Date and time in UTC where the event happened. Date and time should be in the ISO 8601 standard |
+| SessionId | Required |  | [Linkfire session identifier](#attribution-identification) |
 | Event | Required | Play, QualifiedPlay, PlayDuration, Favorite, Share, AddToPlaylist, SaveToLibrary |  |
 | ProductId |  |  |  |
 | EventResource |  | Track, Album, Playlist, Artist page |  |
