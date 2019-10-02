@@ -1,12 +1,12 @@
-Attribution data
+Linkfire Event Attribution Documentation
+
+Data reporting by
 * File
-* S3
-* File format
-* Schedule and frequency
-* Data schema
 * API
-* Conversion script
-* Affiliate program reporting
+* Embedded script
+* 3rd party affiliate programs
+
+
 * Partnerize (formerly PHG)
 * Impact Radius
 * AWIN upcoming
