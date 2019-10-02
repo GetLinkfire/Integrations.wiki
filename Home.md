@@ -1,13 +1,15 @@
-Linkfire Event Attribution Documentation
+# Linkfire Event Attribution Documentation
 
-Data reporting by
-* [File](/File-reporting)
+These pages describe how to exchange data event attribution data with Linkfire. The specs describe the formats we expect and our preferred options.
+
+Data exchange is possible through these methods: 
+* [File](/GetLinkfire/Integrations/wiki/File-reporting)
 * API
-* Embedded script
+* Embedded conversion script
 * 3rd party affiliate programs
     * Partnerize (formerly PHG)
     * Impact Radius
-    * AWIN upcoming
+    * AWIN (upcoming)
 
 
 Search automation
