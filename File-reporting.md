@@ -1,6 +1,6 @@
 # Linkfire event attribution through file reporting 
 
-### Attribution identification
+## Attribution identification
 When entering an attribution partnership with Linkfire, we'll add an extra URL parameter when referring traffic to you. This parameter contains a session id which enables us to attribute the events back to the link and session where the referral happened.
 
 The session id is cookie based and unique for every link and channel. It has a lifetime of 10 minutes 
@@ -9,7 +9,7 @@ Example of a Linkfire session id as a URL parameter: `https://exampledsp.com/rol
 
 The default session id parameter can be altered if it conflicts with existing parameters.
 
-### File format
+## File format
 Our preferred file formats, in order of priority, are:
 1. Parquet ([external documentation](https://parquet.apache.org))
 2. JSON
@@ -42,24 +42,24 @@ These are some of the events and parameters that Linkfire and its clients would 
 
 | Content types | Attributes | Events |
 | --- |--- | --- | 
-| Tracks | ProductId | Play, QualifiedPlay (30s), PlayDuration (percentage), Favorite, Share, Add to playlist, Save to library |
-| Albums | ProductId | Favorite, Share, Save to library |
+| Track | ProductId | Play, QualifiedPlay (30s), PlayDuration (percentage), Favorite, Share, Add to playlist, Save to library |
+| Album | ProductId | Favorite, Share, Save to library |
 | Playlist | ProductId | Favorite, Share |
-| Albums | ArtistId | Follow, Share |
+| Artist page | ArtistId | Follow, Share |
 
 ### Data schema
 | Field | Required? | Expected values | Description |
 | --- | --- | --- | --- | 
 | Timestamp | Required |  |  |
 | SessionId | Required |  | |
-| Event | Required |  |  |
+| Event | Required | Play, QualifiedPlay, PlayDuration, Favorite, Share, AddToPlaylist, SaveToLibrary |  |
 | ProductId |  |  |  |
-| EventResource |  |  |  |
+| EventResource |  | Track, Album, Playlist, Artist page |  |
 | ArtistId |  |  |  |
-| PlayDuration |  |  |  |
+| PlayDuration |  |  | Percentage of the track played before being stopped or skipped |
 | UserId |  |  |  |
-| UserSubscription |  |  |  |
-| UDID |  |  |  |
+| UserSubscription |  |  | Whether the user was a trial, free, premium user |
+| UDID |  |  | Device ID |
 
 **Data schemas in code**
 * Parquet
