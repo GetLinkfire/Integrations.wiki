@@ -16,6 +16,7 @@ Our preferred file formats, in order of priority, are:
 2. JSON
 3. CSV
 
+### Encoding and compression
 Files in JSON or CSV format should be encoded as UTF-8 and gzipped. The original file extension should be available as part of the compressed file name. 
 Example:
 `filename.json.gz`
