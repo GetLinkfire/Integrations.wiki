@@ -1,4 +1,8 @@
-## File delivery
+# Linkfire event attribution through file reporting 
+
+### Attribution identification
+When entering a partnership with Linkfire, we'll add an extra URL parameter when referring traffic to you 
+
 ### File format
 Our preferred file formats, in order of priority, are:
 1. Parquet ([external documentation](https://parquet.apache.org))
