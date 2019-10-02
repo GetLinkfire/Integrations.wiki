@@ -5,9 +5,9 @@ Data reporting by
 * API
 * Embedded script
 * 3rd party affiliate programs
-..* Partnerize (formerly PHG)
-..* Impact Radius
-..* AWIN upcoming
+    * Partnerize (formerly PHG)
+    * Impact Radius
+    * AWIN upcoming
 
 
 Search automation
