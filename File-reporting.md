@@ -1,0 +1,29 @@
+## File format
+Our preferred file formats, in order of priority, are:
+1. [Parquet](https://parquet.apache.org)
+2. JSON
+3. CSV
+
+Files in JSON or CSV format should be encoded as UTF-8 and gzipped. The original file extension should be available as part of the compressed file name. Example:
+	filename.json.gz
+
+## Schedule and frequency
+Data should be at least be delivered in daily intervals, preferably as close to midnight in UTS as possible.
+
+## Folder schema and file names
+File name?
+
+## Delivery destination
+See our docs regarding S3 bucket replication and how to set it up.()
+
+## Data schema
+### Principles
+1. Explicit is better than implicit
+If something can be stated explicitly in the data schema that is much preferred over us arriving at the same result by means of deduction 
+
+### Events
+
+### Required fields
+Session id
+
+### Proposed data schema
