@@ -5,7 +5,7 @@ These pages describe how to exchange data event attribution data with Linkfire. 
 Data exchange is possible through these methods: 
 * [File](/GetLinkfire/Integrations/wiki/File-reporting)
 * API
-* Embedded conversion script
+* [Embedded conversion script](/GetLinkfire/Integrations/wiki/Conversion-Script)
 * 3rd party affiliate programs
     * Partnerize (formerly PHG)
     * Impact Radius
