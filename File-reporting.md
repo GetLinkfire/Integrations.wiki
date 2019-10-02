@@ -59,7 +59,7 @@ These are some of the events and parameters that Linkfire and its clients would 
 | PlayDuration |  |  | Percentage of the track played before being stopped or skipped |
 | UserId |  |  |  |
 | UserSubscription |  |  | Whether the user was a trial, free, premium user |
-| UDID |  |  | Device ID |
+| UDID |  |  | Device Id |
 
 **Data schemas in code**
 * Parquet
