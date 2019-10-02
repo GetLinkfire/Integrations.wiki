@@ -18,5 +18,6 @@ Search automation
 
 
 Delivery
-* S3 Bucket Replication
+* S3 Bucket Replication (agree with Andy where to put his guide)
+    * Currently here: https://github.com/GetLinkfire/Linkfire_Cross-Account-Replication
 * How we exchange keys
