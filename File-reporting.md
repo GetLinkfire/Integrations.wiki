@@ -34,10 +34,9 @@ Files should be delivered to folders corresponding to the report date. Files nam
 
 ## Data
 ### Principles
-1. Explicit is better than implicit
-_If something can be stated explicitly in the data schema that is much preferred over us arriving at the same result by means of deduction_ 
+1. Explicit is better than implicit – If something can be stated explicitly in the data that is much preferred over us arriving at the same result by means of deduction_ 
 2. Use dedicated fields rather than multi-purpose
-3. One row of data should represent one event and not one session
+3. One row of data should represent one event and not one session with several events
 
 ### Events and parameters of interest
 These are some of the events and parameters that Linkfire and its clients would like to track as result of Linkfire directing traffic. We’re only interested in the data that Linkfire refers.
