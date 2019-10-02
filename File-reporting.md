@@ -1,7 +1,12 @@
 # Linkfire event attribution through file reporting 
 
 ### Attribution identification
-When entering a partnership with Linkfire, we'll add an extra URL parameter when referring traffic to you 
+When entering an attribution partnership with Linkfire, we'll add an extra URL parameter when referring traffic to you. This parameter contains a session id which enables us to attribute the events back to the link and session where the referral happened.
+
+The session id is cookie based and unique for every link and channel. It has a lifetime of 10 minutes 
+
+Example of a Linkfire session id as a URL parameter: `https://exampledsp.com/rolling-stones-official/blue-lonesome/?lf=4b9ab0c6-a10e-4e79-aeea-bcc44dc7a058`
+
 
 ### File format
 Our preferred file formats, in order of priority, are:
