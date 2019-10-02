@@ -51,6 +51,7 @@ These are some of the events and parameters that Linkfire and its clients would 
 ### Data schema
 | Field | Required? | Expected values | Description |
 | --- | --- | --- | --- | 
+| Version | Required |  | Version of the data schema used |
 | Timestamp | Required |  | Date and time in UTC where the event happened. Date and time should be in the ISO 8601 standard |
 | SessionId | Required |  | [Linkfire session identifier](#attribution-identification) |
 | Event | Required | Play, QualifiedPlay, PlayDuration, Favorite, Share, AddToPlaylist, SaveToLibrary |  |
