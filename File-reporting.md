@@ -1,4 +1,5 @@
-## File format
+## File delivery
+### File format
 Our preferred file formats, in order of priority, are:
 1. Parquet ([external documentation](https://parquet.apache.org))
 2. JSON
@@ -8,28 +9,30 @@ Files in JSON or CSV format should be encoded as UTF-8 and gzipped. The original
 Example:
 `filename.json.gz`
 
-## Reporting time range
+### Reporting time range
 Data should be at least be delivered in daily intervals, preferably as close to midnight in UTC as possible. Delivery multiple times per days, e.g. hourly, is preferred.
 
-## Folder schema and file names
+### Folder schema and file names
 Files should be delivered to folders corresponding to the report date. Files names should include report date and timestamp for the data pull. Date and time should use the [ISO 8601 standard](https://en.wikipedia.org/wiki/ISO_8601). Example:
 
 `2020-01-01/2020-01-01_2020-01-02T071107Z.parquet`
 
-## Delivery destination
+### Delivery destination
 [See our docs regarding S3 bucket replication and how to set it up](/GetLinkfire/Integrations/insertlinkhere)
 
 ## Data schema
 ### Principles
 1. Explicit is better than implicit
-If something can be stated explicitly in the data schema that is much preferred over us arriving at the same result by means of deduction 
+_If something can be stated explicitly in the data schema that is much preferred over us arriving at the same result by means of deduction_ 
+2. Use dedicated fields rather than multi-purpose
+3. One row per event
 
 ### Events and parameters of interest
 These are some of the events and parameters that Linkfire and its clients would like to track as result of Linkfire directing traffic. We’re only interested in the data that Linkfire refers.
 
 | Content types | Attributes | Events |
 | --- |--- | --- | 
-| Tracks | ProductId, PlayDuration (percentage) | Play, QualifiedPlay (30s), Favorite, Share, Add to playlist, Save to library |
+| Tracks | ProductId | Play, QualifiedPlay (30s), PlayDuration (percentage), Favorite, Share, Add to playlist, Save to library |
 | Albums | ProductId | Favorite, Share, Save to library |
 | Playlist | ProductId | Favorite, Share |
 | Albums | ArtistId | Follow, Share |
@@ -48,9 +51,10 @@ These are some of the events and parameters that Linkfire and its clients would 
 | UserSubscription |  |  |  |
 | UDID |  |  |  |
 
-Data schema as:
+**Data schemas in code**
 * Parquet
 * JSON
 * CSV row
 
 ## Metadata lookup
+In order to process the id's in a data file, we need access to do look-ups of the id's and retrieve the relevant metadata. Please see the page regarding search automation for documentation about exchanging product metadata with Linkfire.
