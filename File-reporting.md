@@ -30,7 +30,7 @@ Files should be delivered to folders corresponding to the report date. Files nam
 `2020-01-01/2020-01-01_2020-01-02T071107Z.parquet`
 
 ### Delivery destination
-[See our docs regarding S3 bucket replication and how to set it up](/GetLinkfire/Integrations/insertlinkhere)
+[See our docs regarding S3 bucket replication and how to set it up](../S3-cross-account-bucket-replication)
 
 ## Data
 ### Principles
@@ -43,10 +43,12 @@ These are some of the events and parameters that Linkfire and its clients would 
 
 | Content types | Attributes | Events |
 | --- |--- | --- | 
-| Track | ProductId | Play, QualifiedPlay (30s), PlayDuration (percentage), Favorite, Share, Add to playlist, Save to library |
-| Album | ProductId | Favorite, Share, Save to library |
+| Track | ProductId | Play, QualifiedPlay (30s), PlayDuration (percentage), Favorite, Share, Add to playlist, Save to library, Purchase |
+| Album | ProductId | Favorite, Share, Save to library, Purchase |
 | Playlist | ProductId | Favorite, Share |
 | Artist page | ArtistId | Follow, Share |
+| Movie _or_ video  | ProductId  | Play, QualifiedPlay (30s), PlayDuration (percentage), Favorite, Share, Add to playlist, Save to library, Purchase  | 
+| Ticket | ProductId  | Purchase, RSVP |
 
 ### Data schema
 | Field | Required? | Expected values | Description |
@@ -56,7 +58,7 @@ These are some of the events and parameters that Linkfire and its clients would 
 | SessionId | Required |  | [Linkfire session identifier](#attribution-identification) |
 | Event | Required | Play, QualifiedPlay, PlayDuration, Favorite, Share, AddToPlaylist, SaveToLibrary |  |
 | ProductId |  |  |  |
-| EventResource |  | Track, Album, Playlist, Artist page |  |
+| ContentType | Required | Track, Album, Playlist, Artist page, Video, Ticket |  |
 | ArtistId |  |  |  |
 | PlayDuration |  |  | Percentage of the track played before being stopped or skipped |
 | UserId |  |  |  |
