@@ -30,7 +30,7 @@ Files should be delivered to folders corresponding to the report date. Files nam
 `2020-01-01/2020-01-01_2020-01-02T071107Z.parquet`
 
 ### Delivery destination
-[See our docs regarding S3 bucket replication and how to set it up](../S3-cross-account-bucket-replication)
+[See our docs regarding S3 bucket replication and how to set it up](../wiki/S3-cross-account-bucket-replication)
 
 ## Data
 ### Principles
