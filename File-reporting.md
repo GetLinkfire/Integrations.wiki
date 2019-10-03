@@ -49,6 +49,7 @@ These are some of the events and parameters that Linkfire and its clients would 
 | Artist page | ArtistId | Follow, Share |
 | Movie _or_ video  | ProductId  | Play, QualifiedPlay (30s), PlayDuration (percentage), Favorite, Share, Add to playlist, Save to library, Purchase  | 
 | Ticket | ProductId  | Purchase, RSVP |
+| Merchandise  | ProductId  | Purchase  |
 
 ### Data schema
 | Field | Required? | Expected values | Description |
