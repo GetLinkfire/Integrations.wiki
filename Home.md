@@ -9,5 +9,5 @@ Data exchange is possible through these methods:
 * [Third party affiliate vendors](../3rd-party-affiliate-programs)
 
 Delivery
-* [S3 cross account bucket replication](../S3-cross-account-bucket-replication)
+* [S3 cross account bucket replication](S3-cross-account-bucket-replication)
 * How we exchange keys
