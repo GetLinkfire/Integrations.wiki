@@ -59,7 +59,7 @@ These are some of the events and parameters that Linkfire and its clients would 
 | SessionId | Required |  | [Linkfire session identifier](#attribution-identification) |
 | Event | Required | Play, QualifiedPlay, PlayDuration, Favorite, Share, AddToPlaylist, SaveToLibrary |  |
 | ProductId |  |  |  |
-| ContentType | Required | Track, Album, Playlist, Artist page, Video, Ticket |  |
+| ContentType | Required | Track, Album, Playlist, Artist page, Video, Ticket, Merchandise |  |
 | ArtistId |  |  |  |
 | PlayDuration |  |  | Percentage of the track played before being stopped or skipped |
 | UserId |  |  |  |
