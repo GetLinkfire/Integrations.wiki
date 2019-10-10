@@ -41,15 +41,16 @@ Files should be delivered to folders corresponding to the report date. Files nam
 ### Events and parameters of interest
 These are some of the events and parameters that Linkfire and its clients would like to track as result of Linkfire directing traffic. We’re only interested in the data that Linkfire refers.
 
-| Content types | Attributes | Events |
-| --- |--- | --- | 
-| Track | ProductId | Play, QualifiedPlay (30s), PlayDuration (percentage), Favorite, Share, Add to playlist, Save to library, Purchase |
-| Album | ProductId | Favorite, Share, Save to library, Purchase |
-| Playlist | ProductId | Favorite, Share |
-| Artist page | ArtistId | Follow, Share |
-| Movie _or_ video  | ProductId  | Play, QualifiedPlay (30s), PlayDuration (percentage), Favorite, Share, Add to playlist, Save to library, Purchase  | 
-| Ticket | ProductId  | Purchase, RSVP |
-| Merchandise  | ProductId  | Purchase  |
+| Content types | Events |
+| ---| --- | 
+| Track | Play, QualifiedPlay (30s), PlayDuration (percentage), Favorite, Share, Add to playlist, Save to library, Purchase |
+| Album | Favorite, Share, Save to library, Purchase |
+| Playlist | Favorite, Share |
+| Artist page | Follow, Share |
+| Movie, video | Play, QualifiedPlay (30s), PlayDuration (percentage), Favorite, Share, Add to playlist, Save to library, Purchase | 
+| Ticket | Purchase, RSVP |
+| Merchandise | Purchase |
+| Membership | Trial, subscription |
 
 ### Data schema
 | Field | Required? | Expected values | Description |
