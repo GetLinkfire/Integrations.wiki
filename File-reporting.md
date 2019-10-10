@@ -59,18 +59,18 @@ These are some of the events and parameters that Linkfire and its clients would 
 | VisitorToken | Required |  | [Linkfire session identifier](#attribution-identification) |
 | Event | Required | Play, QualifiedPlay, PlayDuration, Purchase, Favorite, Share, AddToPlaylist, SaveToLibrary |  |
 | ProductId |  |  |  |
-| ContentCategory |  |  | Music, Movie, Ticket, Merchandise |
-| ContentType | Required | Track, Album, Playlist, Artist page, Video, Movie, Ticket, Type of merchandise |  |
 | ArtistId |  |  |  |
+| UserId |  |  |  |
+| ContentCategory | Required  | Music, Movie, Ticket, Merchandise |  |
+| ContentType | Required | Track, Album, Playlist, Artist page, Video, Movie, Ticket, Type of merchandise |  |
+| ContentTotalDuration |  |  | Total duration of the played content in seconds |
 | PlayDurationPercentage |  |  | Percentage of the track played before being stopped or skipped |
 | PlayDurationTime |  |  |  |
 | PlayDurationUnit |  | Seconds |  |
-| ContentTotalDuration |  |  | Total duration of the played content in seconds |
 | PurchaseValue |  |  |  |
 | PurchaseValueCurrency |  |  |  |
 | PurchaseCommissionValue |  |  |  |
 | PurchaseCommissionValueCurrency |  |  |  |
-| UserId |  |  |  |
 | UserSubscription |  |  | Whether the user was a trial, free, premium user |
 | UDID |  |  | Device Id |
 
