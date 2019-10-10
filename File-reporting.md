@@ -57,11 +57,19 @@ These are some of the events and parameters that Linkfire and its clients would 
 | Version | Required |  | Version of the data schema used |
 | Timestamp | Required |  | Date and time in UTC where the event happened. Date and time should be in the ISO 8601 standard |
 | VisitorToken | Required |  | [Linkfire session identifier](#attribution-identification) |
-| Event | Required | Play, QualifiedPlay, PlayDuration, Favorite, Share, AddToPlaylist, SaveToLibrary |  |
+| Event | Required | Play, QualifiedPlay, PlayDuration, Purchase, Favorite, Share, AddToPlaylist, SaveToLibrary |  |
 | ProductId |  |  |  |
-| ContentType | Required | Track, Album, Playlist, Artist page, Video, Ticket, Merchandise |  |
+| ContentCategory |  |  | Music, Movie, Ticket, Merchandise |
+| ContentType | Required | Track, Album, Playlist, Artist page, Video, Movie, Ticket, Type of merchandise |  |
 | ArtistId |  |  |  |
-| PlayDuration |  |  | Percentage of the track played before being stopped or skipped |
+| PlayDurationPercentage |  |  | Percentage of the track played before being stopped or skipped |
+| PlayDurationTime |  |  |  |
+| PlayDurationUnit |  | Seconds |  |
+| ContentTotalDuration |  |  | Total duration of the played content in seconds |
+| PurchaseValue |  |  |  |
+| PurchaseValueCurrency |  |  |  |
+| PurchaseCommissionValue |  |  |  |
+| PurchaseCommissionValueCurrency |  |  |  |
 | UserId |  |  |  |
 | UserSubscription |  |  | Whether the user was a trial, free, premium user |
 | UDID |  |  | Device Id |
