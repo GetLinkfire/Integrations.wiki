@@ -74,11 +74,3 @@ These are some of the events and parameters that Linkfire and its clients would 
 | CommissionValueCurrency |  |  |  |
 | UserSubscription |  |  | Whether the user was a trial, free, premium user |
 | UDID |  |  | Device Id |
-
-**Data schemas in code**
-* Parquet
-* JSON
-* CSV row
-
-## Metadata lookup
-In order to process the id's in a data file, we need access to do look-ups of the id's and retrieve the relevant metadata. Please see the page regarding search automation for documentation about exchanging product metadata with Linkfire.
