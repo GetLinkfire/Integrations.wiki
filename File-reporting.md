@@ -43,11 +43,11 @@ These are some of the events and parameters that Linkfire and its clients would 
 
 | Content types | Events |
 | ---| --- | 
-| Track | Play, QualifiedPlay (30s), PlayDuration (percentage), Favorite, Share, Add to playlist, Save to library, Purchase |
+| Track | Stream, Qualified stream (30s), Stream duration, Favorite, Share, Add to playlist, Save to library, Purchase |
 | Album | Favorite, Share, Save to library, Purchase |
 | Playlist | Favorite, Share |
 | Artist page | Follow, Share |
-| Movie, video | Play, QualifiedPlay (30s), PlayDuration (percentage), Favorite, Share, Add to playlist, Save to library, Purchase | 
+| Movie, video | Stream, Qualified stream (30s), Play duration, Favorite, Share, Add to playlist, Save to library, Purchase | 
 | Ticket | Purchase, RSVP |
 | Merchandise | Purchase |
 | Membership | Trial, subscription |
@@ -55,22 +55,24 @@ These are some of the events and parameters that Linkfire and its clients would 
 ### Data schema
 | Field | Required? | Expected values | Description |
 | --- | --- | --- | --- | 
-| Version | Required |  | Version of the data schema used |
+| Version | Required | 1.0 | Version of the data schema used |
 | Timestamp | Required |  | Date and time in UTC where the event happened. Date and time should be in the ISO 8601 standard |
 | VisitorToken | Required |  | [Linkfire session identifier](#attribution-identification) |
-| Event | Required | Play, QualifiedPlay, PlayDuration, Purchase, Favorite, Share, AddToPlaylist, SaveToLibrary, Subscribe |  |
+| Event | Required | Stream, QualifiedStream, StreamDuration, Purchase, Favorite, Share, AddToPlaylist, SaveToLibrary, Subscribe |  |
 | ProductId |  |  |  |
 | ArtistId |  |  |  |
-| UserId |  |  |  |
 | ContentCategory | Required  | Music, Movie, Ticket, Merchandise |  |
-| ContentType | Required | Track, Album, Playlist, Artist page, Video, Movie, Ticket, Type of merchandise, Membership |  |
-| ContentTotalDuration |  |  | Total duration of the played content in seconds |
-| PlayDurationPercentage |  |  | Percentage of the track played before being stopped or skipped |
-| PlayDurationTime |  |  |  |
-| PlayDurationUnit |  | Seconds |  |
+| ContentType | Required | Track, Album, Playlist, Artist page, Video, Movie, Ticket, Merchandise, Membership |  |
+| StreamTotalDuration |  |  | Total duration of the streamed content in seconds |
+| StreamDurationPercentage |  |  | Percentage of the track streamed before being stopped or skipped |
+| StreamDurationTime |  |  |  |
+| StreamDurationUnit |  | Seconds |  |
 | PurchaseValue |  |  |  |
 | PurchaseValueCurrency |  |  |  |
 | CommissionValue |  |  |  |
 | CommissionValueCurrency |  |  |  |
+| MerchandiseType |  |  | Type of merchandise, e.g. t-shirt, poster |
+| ShareLabel |  |  | Description of the Share event, e.g. service shared to or way of sharing |
+| AddToPlaylistLabel |  |  | Name of the playlist |
 | UserSubscription |  |  | Whether the user was a trial, free, premium user |
 | UDID |  |  | Device Id |
