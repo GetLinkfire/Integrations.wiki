@@ -60,6 +60,7 @@ These are some of the events and parameters that Linkfire and its clients would 
 | VisitorToken | Required |  | [Linkfire session identifier](#attribution-identification) |
 | Event | Required | Stream, QualifiedStream, StreamDuration, Purchase, Favorite, Share, AddToPlaylist, SaveToLibrary, Subscribe |  |
 | ProductId |  |  |  |
+| ProductName |  |  |  |
 | ArtistId |  |  |  |
 | ContentCategory | Required  | Music, Movie, Ticket, Merchandise |  |
 | ContentType | Required | Track, Album, Playlist, Artist page, Video, Movie, Ticket, Merchandise, Membership |  |
