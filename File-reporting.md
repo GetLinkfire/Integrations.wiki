@@ -1,7 +1,7 @@
 # Linkfire event attribution through file reporting 
 
 ## Attribution identification
-When entering an attribution partnership with Linkfire, we'll add an extra URL parameter when referring traffic to you. This parameter contains a session id which enables us to attribute the events back to the link and session where the referral happened.
+When entering an attribution partnership with Linkfire, we'll add an extra URL parameter when referring traffic to you. This parameter contains a session id which enables us to attribute the conversion events back to the link and session where the referral happened.
 
 The session id is cookie based and unique for every link and channel. It has a lifetime of 10 minutes 
 
