@@ -5,7 +5,10 @@ When entering an attribution partnership with Linkfire, we'll add an extra URL p
 
 The session id is cookie based and unique for every link and channel. It has a lifetime of 10 minutes 
 
-Example of a Linkfire session id as a URL parameter: `https://exampledsp.com/rolling-stones-official/blue-lonesome/?lf=4b9ab0c6-a10e-4e79-aeea-bcc44dc7a058`
+Example of a Linkfire session id as a URL parameter:
+```
+https://exampledsp.com/rolling-stones-official/blue-lonesome/?lf=4b9ab0c6-a10e-4e79-aeea-bcc44dc7a058
+```
 
 The default session id parameter can be altered if it conflicts with existing parameters.
 
@@ -19,22 +22,25 @@ Our preferred file formats, in order of priority, are:
 ### Encoding and compression
 Files in JSON or CSV format should be encoded as UTF-8 and gzipped. The original file extension should be available as part of the compressed file name. 
 Example:
-`filename.json.gz`
+```
+filename.json.gz
+```
 
 ### Reporting time range
 Data should at least be delivered in daily intervals, preferably as close to midnight in UTC as possible. Delivery multiple times per days, e.g. hourly, is preferred.
 
 ### Folder schema and file names
 Files should be delivered to folders corresponding to the report date. Files names should include report date and timestamp for the data pull. Date and time should use the [ISO 8601 standard](https://en.wikipedia.org/wiki/ISO_8601). Example:
-
-`2020-01-01/2020-01-01_2020-01-02T071107Z.parquet`
+```
+2020-01-01/2020-01-01_2020-01-02T071107Z.parquet
+```
 
 ### Delivery destination
 [See our docs regarding S3 bucket replication and how to set it up](../wiki/S3-cross-account-bucket-replication)
 
 ## Data
 ### Principles
-1. Explicit is better than implicit – If something can be stated explicitly in the data that is much preferred over us arriving at the same result by means of deduction_ 
+1. Explicit is better than implicit – If something can be stated explicitly in the data that is much preferred over us arriving at the same result by means of deduction
 2. Use dedicated fields rather than multi-purpose
 3. One row of data should represent one event and not one session with several events
 
