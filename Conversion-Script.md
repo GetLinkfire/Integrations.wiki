@@ -25,9 +25,11 @@ Add the Linkfire conversion script to the page where the user will enter your we
 
 Code sample:
 
-`<!-- Start Linkfire conversion script -->`
-`<script type="text/javascript" src="https://staticcloud.linkfire.com/c1/conversion.js"></script>`
-`<!-- End Linkfire conversion script -->`
+```
+<!-- Start Linkfire conversion script -->
+<script type="text/javascript" src="https://staticcloud.linkfire.com/c1/conversion.js"></script>
+<!-- End Linkfire conversion script -->
+```
 
 ### Execute transaction
 
@@ -44,21 +46,25 @@ Note that the below code samples include example parameters highlighted in purpl
 
 Code sample:
 
-`<!-- Start Linkfire conversion script -->`
-`<script type="text/javascript" src="https://staticcloud.linkfire.com/c1/conversion.js"></script>`
-`<script type="text/javascript">`
-   `window._trackLF('B01BDKNLZG', 'Rihanna - Anti (Standard Edition)', 12.99, 'GBP');`
-`</script>`
-`<!-- End Linkfire conversion script -->`
+```
+<!-- Start Linkfire conversion script -->
+<script type="text/javascript" src="https://staticcloud.linkfire.com/c1/conversion.js"></script>
+<script type="text/javascript">
+   window._trackLF('B01BDKNLZG', 'Rihanna - Anti (Standard Edition)', 12.99, 'GBP');
+</script>
+<!-- End Linkfire conversion script -->
+```
 
 If the transaction includes more than one product, you must call the _trackLF function once for each product.
 
 Code sample:
 
-`<!-- Start Linkfire conversion script -->`
-`<script type="text/javascript" src="https://staticcloud.linkfire.com/c1/conversion.js"></script>`
-`<script type="text/javascript">`
-   `window._trackLF('B01BDKNLZG', 'Rihanna - Anti (Standard Edition)', 12.99, 'GBP');`
-   `window._trackLF('B01LXA76QV', 'Starboy [feat. Daft Punk] [Explicit]', 0.99, 'GBP');`
-`</script>`
-`<!-- End Linkfire conversion script -->`
+```
+<!-- Start Linkfire conversion script -->
+<script type="text/javascript" src="https://staticcloud.linkfire.com/c1/conversion.js"></script>
+<script type="text/javascript">
+   window._trackLF('B01BDKNLZG', 'Rihanna - Anti (Standard Edition)', 12.99, 'GBP');
+   window._trackLF('B01LXA76QV', 'Starboy [feat. Daft Punk] [Explicit]', 0.99, 'GBP');
+</script>
+<!-- End Linkfire conversion script -->
+```
