@@ -13,7 +13,7 @@ If the external service has an artist page, the following data is necessary for 
 * Artist name
 * International Artist name _(if possible)_
 * Web Url _(only if not composed by common structure and id)_
-* Internal Id **(Optional)**
+* Internal Id (Optional)
 * Mobile url _(if app available and can’t be composed by id)_
 * Artwork url (if possible min. 320x320)
 * Genre: Yes, as an array of string values
