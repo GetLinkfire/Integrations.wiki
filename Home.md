@@ -1,9 +1,9 @@
-# Linkfire Integrations Documentation
+# Linkfire integrations documentation
 
-## Event Attribution
+## Event attribution
 These pages describe how to exchange event attribution data with Linkfire. The specs describe the formats we expect and our preferred options.
 
-### Data exchange is possible through these methods
+### Event attribution is possible through these methods
 * [File reporting](File-reporting)
 * [Embedded conversion script](Conversion-Script)
 * [Third party affiliate vendors](3rd-party-affiliate-programs)
