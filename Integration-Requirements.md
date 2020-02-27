@@ -6,6 +6,7 @@
 
 **Mobile url:** mobile url only required if different from the Web url. meaning, if they have an app that requires a specific schema.
 
+
 **Artist page:** 
 If the external service has an artist page, the following data is necessary for each artist. The artist name should be searchable:
 
@@ -16,6 +17,7 @@ If the external service has an artist page, the following data is necessary for 
 * Mobile url _(if app available and can’t be composed by id)_
 * Artwork url (if possible min. 320x320)
 * Genre: Yes, as an array of string values
+
 
 **Album page:**
 If the external service has the option to link to albums, the following data should be provided for each album. Combination of album and artist name should be searchable:
@@ -34,15 +36,16 @@ If the external service has the option to link to albums, the following data sho
 * Genre
 * List of available countries (if geographically limited) 2 digit iso code
 
+
 **Track page**
 If the external service has the option of linking directly to tracks the following data should be provided for each track. Combination of artist name and track name should be searchable:
 
 * Internal Id
 * Artist name
-* Album name (optional but highly preferred)
+* Album name (optional but **highly** preferred)
 * Track name
-* ISRC code (optional but highly preferred)
-* UPC code (optional)
+* ISRC code (optional but **highly** preferred)
+* UPC code (optional but **highly** preferred)
 * Tracklength (optional)
 * Sample url (optional)
 * Artwork url (if possible min. 320x320)
@@ -50,6 +53,7 @@ If the external service has the option of linking directly to tracks the followi
 * Mobile url (if possible)
 * List of available countries (if geographically limited) 2 digit iso code
 * Genre
+
 
 **Playlist page** 
 If the external service has the option of linking directly to playlists the following data should be provided for each playlist. Combination of playlist name, artist name and track name should be searchable:
