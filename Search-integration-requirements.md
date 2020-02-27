@@ -31,7 +31,8 @@ If the external service has the option to link to albums, the following data sho
 * Length of album (total number of seconds for all tracks) (optional)
 * Samples (optional): Sample Track URl
 * Artwork url (if possible min. 320x320)
-* Web url•Mobile url (if possible)
+* Web url
+* Mobile url (if possible)
 * Release country
 * Release date
 * Genre
@@ -64,7 +65,8 @@ If the external service has the option of linking directly to playlists the foll
 * Playlist Source: Source URL
 * Number of tracks
 * Tracklist: List of Artist & Track names
-* Creator•Creation Date
+* Creator
+* Creation Date
 * Artwork: Same as artwork for Albums/Tracks
 
 If the data is made available by API, there should be a filtering option to at least filter albums by artist and album name, and tracks by track name and artist name. 
