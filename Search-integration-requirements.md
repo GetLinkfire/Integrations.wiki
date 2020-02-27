@@ -15,6 +15,7 @@ If the external service has an artist page, the following data is necessary for 
 | :------        | :---------: | :------------------: | :--------: | :-----------: |
 | Artist name | x |  |  |  |  |
 | Internal Id | x |  |  |  |  |
+| Label | x |  |  |  |
 | Web Url _(only if not composed by common structure and id)_ | x |  |  |  |  |
 | Mobile url _(if app available and can’t be composed by id)_ | x |  |  |  |  |
 | Artwork url (if possible min. 320x320) | x |  |  |  |  |
@@ -54,6 +55,7 @@ If the external service has the option of linking directly to tracks the followi
 | Track name | x |  |  |  |  
 | Internal Id | x |  |  |  |
 | Artist name | x |  |  |  |
+| Label | x |  |  |  |
 | Web url | x |  |  |  |
 | List of available countries (if geographically limited) 2 digit iso code | x |  |  |  |
 | Album name |  | x |  |  |
