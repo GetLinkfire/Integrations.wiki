@@ -7,66 +7,80 @@
 **Mobile url:** mobile url only required if different from the Web url. meaning, if they have an app that requires a specific schema.
 
 
+
 **Artist page:** 
 If the external service has an artist page, the following data is necessary for each artist. The artist name should be searchable:
 
-* Artist name
-* International Artist name _(if possible)_
-* Web Url _(only if not composed by common structure and id)_
-* Internal Id (Optional)
-* Mobile url _(if app available and can’t be composed by id)_
-* Artwork url (if possible min. 320x320)
-* Genre: Yes, as an array of string values
+|     | Mandatory   | Highly recommended   | Optional   | If possible   |
+| :------        | :---------: | :------------------: | :--------: | :-----------: |
+| Artist name | x |  |  |  |  |
+| Internal Id | x |  |  |  |  |
+| Web Url _(only if not composed by common structure and id)_ | x |  |  |  |  |
+| Mobile url _(if app available and can’t be composed by id)_ | x |  |  |  |  |
+| Artwork url (if possible min. 320x320) | x |  |  |  |  |
+| Genre as an array of string values |  | x |  |  |  |
+| International Artist name |  |  |  | x |
+
 
 
 **Album page:**
 If the external service has the option to link to albums, the following data should be provided for each album. Combination of album and artist name should be searchable:
 
-* Internal Id
-* Artist name
-* Album name
-* Upc code (optional but highly preferred). We support a 12 DigitUPC-A code
-* Number of tracks (optional)
-* Length of album (total number of seconds for all tracks) (optional)
-* Samples (optional): Sample Track URl
-* Artwork url (if possible min. 320x320)
-* Web url
-* Mobile url (if possible)
-* Release country
-* Release date
-* Genre
-* List of available countries (if geographically limited) 2 digit iso code
+|     | Mandatory   | Highly recommended   | Optional   | If possible   |
+| :------        | :---------: | :------------------: | :--------: | :-----------: |
+| Album name | x |  |  |  |  
+| Internal Id | x |  |  |  |  |
+| Artist name | x |  |  |  |
+| Web url | x |  |  |  |
+| Release date | x |  |  |  |
+| Label | x |  |  |  |
+| List of available countries (if geographically limited) 2 digit iso code | x |  |  |  |
+| Release country |  | x |  |  |
+| Genre as an array of string values |  | x |  |  |
+| Upc code. _(We support a 12 Digit UPC-A code)_ |  | x |  |  |
+| Number of tracks |  |  | x |  |
+| Length of album (total number of seconds for all tracks) |  |  | x |  |
+| Samples (optional): Sample Track URl |  |  | x |  |
+| Artwork url (if possible min. 320x320) |  |  | x |  |
+| Mobile url |  |  |  | x |
+
 
 
 **Track page**
 If the external service has the option of linking directly to tracks the following data should be provided for each track. Combination of artist name and track name should be searchable:
 
-* Internal Id
-* Artist name
-* Album name (optional but **highly** preferred)
-* Track name
-* ISRC code (optional but **highly** preferred)
-* UPC code (optional but **highly** preferred)
-* Tracklength (optional)
-* Sample url (optional)
-* Artwork url (if possible min. 320x320)
-* Web url
-* Mobile url (if possible)
-* List of available countries (if geographically limited) 2 digit iso code
-* Genre
+|     | Mandatory   | Highly recommended   | Optional   | If possible   |
+| :------        | :---------: | :------------------: | :--------: | :-----------: |
+| Track name | x |  |  |  |  
+| Internal Id | x |  |  |  |
+| Artist name | x |  |  |  |
+| Web url | x |  |  |  |
+| List of available countries (if geographically limited) 2 digit iso code | x |  |  |  |
+| Album name |  | x |  |  |
+| ISRC code |  | x |  |  |
+| UPC code |  | x |  |  |
+| Genre as an array of string values |  | x |  |  |
+| Tracklength |  |  | x |  |
+| Sample url |  |  | x |  |
+| Artwork url (if possible min. 320x320) |  |  | x |  |
+| Mobile url |  |  |  | x |
+
 
 
 **Playlist page** 
 If the external service has the option of linking directly to playlists the following data should be provided for each playlist. Combination of playlist name, artist name and track name should be searchable:
 
-* Internal Id
-* Playlist name
-* Playlist Source: Source URL
-* Number of tracks
-* Tracklist: List of Artist & Track names
-* Creator
-* Creation Date
-* Artwork: Same as artwork for Albums/Tracks
+|     | Mandatory   | Highly recommended   | Optional   | If possible   |
+| :------        | :---------: | :------------------: | :--------: | :-----------: |
+| Playlist name | x |  |  |  |  
+| Internal Id | x |  |  |  |
+| Playlist Source: Source URL | x |  |  |  |
+| Number of tracks | x |  |  |  |
+| Tracklist: List of Artist & Track names | x |  |  |  |
+| Creator | x |  |  |  |
+| Artwork: Same as artwork for Albums/Tracks | x | |  |  |
+| Creation Date |  | x |  |  |
+
 
 If the data is made available by API, there should be a filtering option to at least filter albums by artist and album name, and tracks by track name and artist name. 
 
