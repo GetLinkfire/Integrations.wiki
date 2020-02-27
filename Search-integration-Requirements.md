@@ -10,6 +10,7 @@
 **Artist page:** 
 If the external service has an artist page, the following data is necessary for each artist. The artist name should be searchable:
 
+
 * Artist name
 * International Artist name _(if possible)_
 * Web Url _(only if not composed by common structure and id)_
