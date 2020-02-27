@@ -1,6 +1,6 @@
 ## All
 
-**Internal Id:** Internal# #  ID used for de-duplication and generating urls if possible
+**Internal Id:** Internal ID used for de-duplication and generating urls if possible
 
 **Web url:** Required, If we can't compose the url from the Internal ID
 
