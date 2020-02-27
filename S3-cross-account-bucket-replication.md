@@ -1,4 +1,4 @@
-# S3 cross account bucket replication
+# S3 cross account bucket replication with Linkfire as the destination
 
 ## Details
 
