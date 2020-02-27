@@ -10,11 +10,6 @@
 **Artist page:** 
 If the external service has an artist page, the following data is necessary for each artist. The artist name should be searchable:
 
-| --- | --- | --- | --- | 
-| Version | Required | 1.0 | Version of the data schema used |
-| Timestamp | Required |  | Date and time in UTC where the event happened. Date and time should be in the ISO 8601 standard |
-
-|Mandatory|Optional|highly recommended|
 * Artist name
 * International Artist name _(if possible)_
 * Web Url _(only if not composed by common structure and id)_
