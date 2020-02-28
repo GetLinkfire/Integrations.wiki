@@ -86,7 +86,7 @@ If the external service has the option of linking directly to playlists the foll
 
 If the data is made available by API, there should be a filtering option to at least filter albums by artist and album name, and tracks by track name and artist name. 
 
-To lookupartists there should be an option to filter by artist name. If possible it would be useful to be able to limit results by isrc or upc codes as well.
+To lookupartists there should be an option to filter by artist name. It's highly recommended to be able to limit results by isrc or upc codes as well.
 
 Finally,Linkfire needs a way to look up links from an original url. This can be done by either providinga service that can translate a url to a result or if it is possible to resolve the id of the item from the url schema Linkfire can extract the id and lookup based on that.
 
