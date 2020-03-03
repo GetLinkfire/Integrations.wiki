@@ -15,7 +15,6 @@ If the external service has an artist page, the following data is necessary for 
 | :------        | :---------: | :------------------: | :--------: | :-----------: |
 | Artist name | x |  |  |  |  |
 | Internal Id | x |  |  |  |  |
-| Label | x |  |  |  |
 | Web Url _(only if not composed by common structure and id)_ | x |  |  |  |  |
 | Mobile url _(if app available and can’t be composed by id)_ | x |  |  |  |  |
 | Artwork url (if possible min. 320x320) | x |  |  |  |  |
