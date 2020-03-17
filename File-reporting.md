@@ -35,6 +35,14 @@ Files should be delivered to folders corresponding to the report date. Files nam
 2020-01-01/2020-01-01_2020-01-02T071107Z.parquet
 ```
 
+In cases where one delivery can consist of several files, there should be one folder per delivery (e.g. day or hour) containing all files for that delivery. Additionally, an empty text file named `_SUCCESS` will help recognize that the delivery is complete. Example:
+
+```
+2020-01-01/2020-01-01_2020-01-02T071107Z/part-r-0000.parquet
+2020-01-01/2020-01-01_2020-01-02T071107Z/part-r-0001.parquet
+2020-01-01/2020-01-01_2020-01-02T071107Z/part-r-0042.parquet
+2020-01-01/2020-01-01_2020-01-02T071107Z/_SUCCESS
+```
 ### Delivery destination
 [See our docs regarding S3 bucket replication and how to set it up](../wiki/S3-cross-account-bucket-replication)
 
