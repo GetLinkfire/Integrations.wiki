@@ -67,10 +67,10 @@ These are some of the events and parameters that Linkfire and its clients would 
 | Membership | Trial, subscription |
 
 ### Data schema
-| Field | Required? | Expected values / Example | Description |
+| Field | Required? | Expected values | Description |
 | --- | --- | --- | --- | 
 | Version | Required | 1.0 | Version of the data schema used |
-| Timestamp | Required | 2019-12-25T21:50:55Z | Date and time in UTC where the event happened. Date and time should be in the ISO 8601 standard |
+| Timestamp | Required | YYYY-MM-DDThh:mm:ssZ | Date and time in UTC where the event happened. Date and time should be in the ISO 8601 standard |
 | VisitorToken | Required |  | [Linkfire session identifier](#attribution-identification) |
 | Event | Required | Stream, QualifiedStream, StreamDuration, Purchase, Favorite, Share, AddToPlaylist, SaveToLibrary, Subscribe |  |
 | ProductId |  |  |  |
