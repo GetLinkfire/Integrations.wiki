@@ -76,6 +76,7 @@ These are some of the events and parameters that Linkfire and its clients would 
 | ProductId |  |  |  |
 | ProductName |  |  |  |
 | ArtistId |  |  |  |
+| ArtistName |  |  |  |
 | ContentCategory | Required  | Music, Movie, Ticket, Merchandise |  |
 | ContentType | Required | Track, Album, Playlist, Artist page, Video, Ticket, T-shirt, Membership |  |
 | StreamTotalDuration |  |  | Total duration of the streamed content in seconds |
