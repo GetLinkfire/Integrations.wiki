@@ -31,7 +31,6 @@ If the external service has the option to link to albums, the following data sho
 | Internal Id | x |  |  |  |  |
 | Artist name | x |  |  |  |
 | Web url | x |  |  |  |
-| Release date | x |  |  |  |
 | Label | x |  |  |  |
 | List of available countries (if geographically limited) 2 digit iso code | x |  |  |  |
 | Release country |  | x |  |  |
@@ -39,6 +38,7 @@ If the external service has the option to link to albums, the following data sho
 | Upc code. _(We support a 12 Digit UPC-A code)_ |  | x |  |  |
 | Number of tracks |  |  | x |  |
 | Length of album (total number of seconds for all tracks) |  |  | x |  |
+| Release date |  |  | x |  |
 | Samples (optional): Sample Track URl |  |  | x |  |
 | Artwork url (if possible min. 320x320) |  |  | x |  |
 | Mobile url |  |  |  | x |
@@ -60,6 +60,7 @@ If the external service has the option of linking directly to tracks the followi
 | ISRC code |  | x |  |  |
 | UPC code |  | x |  |  |
 | Genre as an array of string values |  | x |  |  |
+| Release date |  |  | x |  |
 | Tracklength |  |  | x |  |
 | Sample url |  |  | x |  |
 | Artwork url (if possible min. 320x320) |  |  | x |  |
