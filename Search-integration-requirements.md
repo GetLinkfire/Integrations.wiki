@@ -19,7 +19,7 @@ If the external service has an artist page, the following data is necessary for 
 | Mobile url _(if app available and can’t be composed by id)_ | x |  |  |  |  |
 | Genre as an array of string values |  | x |  |  |  |
 | International Artist name |  |  |  | x |
-| Artwork url (if possible min. 320x320) | |  |  | x  |  |
+| Artwork url (if possible min. 320x320) | |  | x |   |  |
 
 
 
