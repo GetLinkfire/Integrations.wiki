@@ -32,13 +32,13 @@ If the external service has the option to link to albums, the following data sho
 | Artist name | x |  |  |  |
 | Web url | x |  |  |  |
 | Label | x |  |  |  |
+| Release date | x |  |  |  |
 | List of available countries (if geographically limited) 2 digit iso code | x |  |  |  |
 | Release country |  | x |  |  |
 | Genre as an array of string values |  | x |  |  |
 | Upc code. _(We support a 12 Digit UPC-A code)_ |  | x |  |  |
 | Number of tracks |  |  | x |  |
 | Length of album (total number of seconds for all tracks) |  |  | x |  |
-| Release date |  |  | x |  |
 | Samples (optional): Sample Track URl |  |  | x |  |
 | Artwork url (if possible min. 320x320) |  |  | x |  |
 | Mobile url |  |  |  | x |
@@ -56,11 +56,11 @@ If the external service has the option of linking directly to tracks the followi
 | Label | x |  |  |  |
 | Web url | x |  |  |  |
 | List of available countries (if geographically limited) 2 digit iso code | x |  |  |  |
+| Release date | x |  |  |  |
 | Album name |  | x |  |  |
 | ISRC code |  | x |  |  |
 | UPC code |  | x |  |  |
 | Genre as an array of string values |  | x |  |  |
-| Release date |  |  | x |  |
 | Tracklength |  |  | x |  |
 | Sample url |  |  | x |  |
 | Artwork url (if possible min. 320x320) |  |  | x |  |
