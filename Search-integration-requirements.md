@@ -56,7 +56,6 @@ If the external service has the option of linking directly to tracks the followi
 | Label | x |  |  |  |
 | Web url | x |  |  |  |
 | List of available countries (if geographically limited) 2 digit iso code | x |  |  |  |
-| Release date | x |  |  |  |
 | Album name |  | x |  |  |
 | ISRC code |  | x |  |  |
 | UPC code |  | x |  |  |
