@@ -7,7 +7,7 @@ The session id is cookie based and unique for every link and channel. It has a l
 
 Example of a Linkfire session id as a URL parameter:
 ```
-https://exampledsp.com/rolling-stones-official/blue-lonesome/?lf=4b9ab0c6-a10e-4e79-aeea-bcc44dc7a058
+https://exampledsp.com/rolling-stones-official/blue-lonesome/?lf=e96a86726be351a90fdf0535e8c50c0e
 ```
 
 The default session id parameter can be altered if it conflicts with existing parameters.
