@@ -30,7 +30,7 @@ filename.json.gz
 Data should at least be delivered in daily intervals, preferably as close to midnight in UTC as possible. Delivery multiple times per days, e.g. hourly, is preferred.
 
 ### Folder schema and file names
-Files should be delivered to folders corresponding to the report date. Files names should include report date and timestamp for the data pull. Date and time should use the [ISO 8601 standard](https://en.wikipedia.org/wiki/ISO_8601). Example:
+Files should be delivered to folders corresponding to the report date. Files names should include report date and timestamp for the data pull. Date and time should use the [ISO 8601 standard](https://en.wikipedia.org/wiki/ISO_8601) and be in UTC. Example:
 ```
 2020-01-01/2020-01-01_2020-01-02T071107Z.parquet
 ```
