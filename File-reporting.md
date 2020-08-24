@@ -40,6 +40,7 @@ In cases where one delivery can consist of several files, there should be one fo
 ```
 2020-01-01/2020-01-01_2020-01-02T071107Z/part-r-0000.parquet
 2020-01-01/2020-01-01_2020-01-02T071107Z/part-r-0001.parquet
+...
 2020-01-01/2020-01-01_2020-01-02T071107Z/part-r-0042.parquet
 2020-01-01/2020-01-01_2020-01-02T071107Z/_SUCCESS
 ```
