@@ -33,7 +33,7 @@ Data should at least be delivered in daily intervals, preferably as close to mid
 Files should be delivered to folders corresponding to the delivery time. Files names should include report date and timestamp for the report generation. Date and time should use the [ISO 8601 standard](https://en.wikipedia.org/wiki/ISO_8601) and be in UTC. Example:
 ```
 2021-01-02/2021-01-01_2021-01-02T071107Z.parquet
-[delivery date]/[report date]_[report-generation]
+[delivery date]/[report date]_[report generation date and time]
 ```
 
 In cases where one delivery can consist of several files, there should be one folder per delivery (e.g. day or hour) containing all files for that delivery. Additionally, an empty text file named `_SUCCESS` - added after all data was written - will help recognize that the delivery is complete. Example:
