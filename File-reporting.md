@@ -30,19 +30,20 @@ filename.json.gz
 Data should at least be delivered in daily intervals, preferably as close to midnight in UTC as possible. Delivery multiple times per days, e.g. hourly, is preferred.
 
 ### Folder schema and file names
-Files should be delivered to folders corresponding to the report date. Files names should include report date and timestamp for the data pull. Date and time should use the [ISO 8601 standard](https://en.wikipedia.org/wiki/ISO_8601) and be in UTC. Example:
+Files should be delivered to folders corresponding to the delivery time. Files names should include report date and timestamp for the report generation. Date and time should use the [ISO 8601 standard](https://en.wikipedia.org/wiki/ISO_8601) and be in UTC. Example:
 ```
-2020-01-01/2020-01-01_2020-01-02T071107Z.parquet
+2021-01-02/2021-01-01_2021-01-02T071107Z.parquet
+[delivery date]/[report date]_[report-generation]
 ```
 
 In cases where one delivery can consist of several files, there should be one folder per delivery (e.g. day or hour) containing all files for that delivery. Additionally, an empty text file named `_SUCCESS` - added after all data was written - will help recognize that the delivery is complete. Example:
 
 ```
-2020-01-01/2020-01-01_2020-01-02T071107Z/part-r-0000.parquet
-2020-01-01/2020-01-01_2020-01-02T071107Z/part-r-0001.parquet
+2021-01-02/2021-01-01_2021-01-02T071107Z/part-r-0000.parquet
+2021-01-02/2021-01-01_2021-01-02T071107Z/part-r-0001.parquet
 ...
-2020-01-01/2020-01-01_2020-01-02T071107Z/part-r-0042.parquet
-2020-01-01/2020-01-01_2020-01-02T071107Z/_SUCCESS
+2021-01-02/2021-01-01_2021-01-02T071107Z/part-r-0042.parquet
+2021-01-02/2021-01-01_2021-01-02T071107Z/_SUCCESS
 ```
 ### Delivery destination
 [See our docs regarding S3 bucket replication and how to set it up](../wiki/S3-cross-account-bucket-replication)
