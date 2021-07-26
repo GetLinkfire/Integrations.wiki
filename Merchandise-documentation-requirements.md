@@ -5,7 +5,7 @@ Draft - TBC
 | Artist name | x |  |  |  |  |
 | Product url | x |  |  |  |  |
 | Image url | x |  |  |  |  |
-| Product_name | x |  |  |  |  |
+| Product_name |  | x |  |  |  |
 | Product description |  | x |  |  |  |
 | Price |  | x |  |  |  |
 | Currency |  | x |  |  |  |
