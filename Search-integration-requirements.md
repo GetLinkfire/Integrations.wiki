@@ -86,7 +86,7 @@ If the data is made available by API, there should be a filtering option to at l
 
 To lookup artists there should be an option to filter by artist name. It's highly recommended to be able to limit results by isrc or upc codes and have the catalog available in english as well.
 
-Finally,Linkfire needs a way to look up links from an original url. This can be done by either providinga service that can translate a url to a result or if it is possible to resolve the id of the item from the url schema Linkfire can extract the id and lookup based on that.
+Finally, Linkfire needs a way to look up links from an original url. This can be done by either providing a service that can translate a url to a result or if it is possible to resolve the id of the item from the url schema Linkfire can extract the id and lookup based on that.
 
 **Spotify Example**
 E.g. https://open.spotify.com/track/7wqSzGeodspE3V6RBD5W8Lfrom Spotify’s url we can resolve that the item is a track and the id of the track is 7wqSzGeodspE3V6RBD5W8L. Linkfire will then through the Spotify api lookup the track based on that id.
