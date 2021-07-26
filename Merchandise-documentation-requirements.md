@@ -4,9 +4,9 @@ Draft - TBC
 | :------        | :---------: | :------------------: | :--------: | :-----------: |
 | Artist name | x |  |  |  |  |
 | Product url | x |  |  |  |  |
-| Product description | x |  |  |  |  |
 | Image url | x |  |  |  |  |
 | Product_name | x |  |  |  |  |
+| Product description |  | x |  |  |  |
 | Price |  | x |  |  |  |
 | Currency |  | x |  |  |  |
 | Variant title / Size |  | x |  |  |  |
