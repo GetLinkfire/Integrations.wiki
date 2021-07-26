@@ -6,6 +6,8 @@ Draft - TBC
 | Product url | x |  |  |  |  |
 | Image url | x |  |  |  |  |
 | Product type |  | x |  |  |  |
+| Price |  | x |  |  |  |
+| Currency |  | x |  |  |  |
 | Product_name |  | x |  |  |  |
 | Product description |  | x |  |  |  |
 | Variant title / Size |  | x |  |  |  |
