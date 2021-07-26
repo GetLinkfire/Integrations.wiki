@@ -5,12 +5,10 @@ Draft - TBC
 | Artist name | x |  |  |  |  |
 | Product url | x |  |  |  |  |
 | Image url | x |  |  |  |  |
+| Product type |  | x |  |  |  |
 | Product_name |  | x |  |  |  |
 | Product description |  | x |  |  |  |
-| Price |  | x |  |  |  |
-| Currency |  | x |  |  |  |
 | Variant title / Size |  | x |  |  |  |
-| Product type |  | x |  |  |  |
 | iso_codes / available markets |  | x |  |  |  |
 | Product availability in the warehouse |  | x |  |  |  |
 | Some sort of popularity score/tag |  | x |  |  |  |
