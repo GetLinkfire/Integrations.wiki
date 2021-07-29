@@ -8,7 +8,7 @@ Draft - TBC
 | Product type (t-shirt, Hoodie etc) |  | x |  |  |  |
 | Price |  | x |  |  |  |
 | Currency |  | x |  |  |  |
-| Product_name |  | x |  |  |  |
+| Product name |  | x |  |  |  |
 | Product description |  | x |  |  |  |
 | Variant title / Size |  | x |  |  |  |
 | iso_codes / available markets |  | x |  |  |  |
