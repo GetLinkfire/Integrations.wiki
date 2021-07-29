@@ -14,9 +14,9 @@ Draft - TBC
 | iso_codes / available markets |  | x |  |  |  |
 | Product availability in the warehouse |  | x |  |  |  |
 | Some sort of popularity score/tag |  | x |  |  |  |
+| Quantity sold |  | x |  |  |  |
 | Discount / special offers information |  | x |  |  |  |
 | Discount / special offers information |  |  | x |  |  |
 | last_updated |  |  | x |  |  |
 | Internal artist id |  |  | x |  |  |
 | Barcode |  |  |  | x |  |
-| Quantity sold |  |  |  | x |  |
