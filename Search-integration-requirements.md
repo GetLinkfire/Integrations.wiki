@@ -92,14 +92,14 @@ If the external service has the option of linking directly to playlists the foll
 **Recommended endpoint structure**
 >The following are Linkfire recommendations to g
 
-|                    | Example query                    | Mandatory   | Highly recommended   | Optional   | If possible   |
-| :--------------     | :---------:| :---------: | :------------------: | :--------: | :-----------: |
+| Description         | Sample                    | Mandatory   | Highly recommended   | Optional   |
+| :-----------------: | :----------------------: | :---------: | :------------------: | :--------: |
 | **SearchTrack** |  |  |  |  |
 |* By TrackTitle/AlbumTitle/ArtistName | {baseUrl}/search/tracks?track={trackTitle}&album={albumTitle?}&artist={artistName?} | x |  |  |
-|* By TrackTitle/AlbumTitle/ArtistName |  |  |  |  |
-|* By TrackTitle/AlbumTitle/ArtistName |  |  |  |  |
-|* By TrackTitle/AlbumTitle/ArtistName |  |  |  |  |
-|* By TrackTitle/AlbumTitle/ArtistName |  |  |  |  |
+|* By Id |  |  |  |  |
+|* By ISRC |  |  |  |  |
+|* By Ids |  |  |  |  |
+|* By ISRCs |  |  |  |  |
 | **SearchAlbum** |  |  |  |  |
 |* By AlbumTitle/ArtistName | {baseUrl}/search/albums?album={albumTitle}&artist={artistName?} | x |  |  |
 |* By TrackTitle/AlbumTitle/ArtistName |  |  |  |  |
