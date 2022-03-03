@@ -94,15 +94,20 @@ If the external service has the option of linking directly to playlists the foll
 
 | Description | Sample  | Mandatory   | Highly recommended   | Optional   | Mandatory Params   | Highly recommended Params    |
 | :-----------------     | :----------------------     | :---------: | :------------------: | :--------: |:--------: |:--------: |
-| **SearchTrack** |  |  |  |  |
+| **SearchTrack** |  |  |  |  |  |  |
 |* By TrackTitle/AlbumTitle/ArtistName | {baseUrl}/search/tracks?track={trackTitle}&album={albumTitle?}&artist={artistName?} | x |  |  |
-|* By Id |  |  |  |  |
-|* By ISRC |  |  |  |  |
-|* By Ids |  |  |  |  |
-|* By ISRCs |  |  |  |  |
-| **SearchAlbum** |  |  |  |  |
-|* By AlbumTitle/ArtistName | {baseUrl}/search/albums?album={albumTitle}&artist={artistName?} | x |  |  |
-|* By TrackTitle/AlbumTitle/ArtistName |  |  |  |  |
+|* By Id | {baseUrl}/search/tracks?isrc={isrc} |  | x |  |  |  |
+|* By ISRC | {baseUrl}/search/tracks?isrc={isrc} |  | x |  |  |  |
+|* By Ids | {baseUrl}/search/tracks?ids={ids} |  | x |  |  |  |
+|* By ISRCs | {baseUrl}/search/tracks?isrc={isrcs} |  |  | x |  |  |
+|* By AlbumTitle/ArtistName | {baseUrl}/search/tracks?album={albumTitle}&artist={artistName?} |  |  | x |  |  |
+|* By ArtistName | {baseUrl}/search/tracks?artist={artistName} |  |  | x |  |  |
+|* By AlbumId | {baseUrl}/search/tracks?albumId={albumId} |  |  | x |  |  |
+|* By ArtistId | {baseUrl}/search/tracks?artistId={artistId} |  |  | x |  |  |
+| |  |  |  |  |  |  |
+| **SearchAlbum** |  |  |  |  |  |  |
+|* By AlbumTitle/ArtistName | {baseUrl}/search/albums?album={albumTitle}&artist={artistName?} | x |  |  |  |  |  |
+|* By TrackTitle/AlbumTitle/ArtistName |  | x |  |  |  |  |
 
 If the data is made available by API, there should be a filtering option to at least filter albums by artist and album name, and tracks by track name and artist name. 
 
