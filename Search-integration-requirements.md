@@ -87,6 +87,13 @@ If the external service has the option of linking directly to playlists the foll
 | Creation Date |  | x |  |  |
 
 
+|     | Mandatory   | Highly recommended   | Optional   | If possible   |
+| :------        | :---------: | :------------------: | :--------: | :-----------: |
+| Playlist name |  |  |  |  |  
+| * Playlist name | x |  |  |  |  
+| ** Playlist name | x |  |  |  |  
+
+
 If the data is made available by API, there should be a filtering option to at least filter albums by artist and album name, and tracks by track name and artist name. 
 
 To lookup artists there should be an option to filter by artist name. It's highly recommended to be able to limit results by isrc or upc codes and have the catalog available in english as well.
