@@ -111,7 +111,7 @@ If the external service has the option of linking directly to playlists the foll
 | {baseUrl}/search/albums?upc={upc}  |  | x |  |  |  |
 | {baseUrl}/search/albums?ids={ids}  |  | x |  |  |  |
 | {baseUrl}/search/albums?upc={upcs} |  | x |  |  |  |
-| {baseUrl}/search/albums?artistid={artistId}  |  |  | x |  |  |
+| {baseUrl}/search/albums?artistid={artistId}  |  | x |  |  |  |
 | {baseUrl}/search/albums?artist={artistName}  |  |  | x |  |  |
 | |  |  |  |  |  |  |
 | **SearchArtist** |  |  |  |  |  |  |
