@@ -8,6 +8,8 @@
 
 
 
+***
+
 **Artist page:** 
 > If the external service has an artist page, the following data is necessary for each artist. The artist name should be searchable:
 
@@ -22,6 +24,8 @@
 | Artist image url |  | x |  |  |  |
 | International Artist name |  |  |  | x |
 
+
+***
 
 **Album page:**
 >If the external service has the option to link to albums, the following data should be provided for each album. Combination of album and artist name should be searchable:
@@ -47,6 +51,8 @@
 | Mobile url |  |  |  | x |
 
 
+***
+
 
 **Track page**
 >If the external service has the option of linking directly to tracks the following data should be provided for each track. Combination of artist name and track name should be searchable:
@@ -71,6 +77,8 @@
 | Mobile url |  |  |  | x |
 
 
+***
+
 
 **Playlist page** 
 >If the external service has the option of linking directly to playlists the following data should be provided for each playlist. Combination of playlist name, artist name and track name should be searchable:
@@ -86,6 +94,8 @@
 | Artwork: Same as artwork for Albums/Tracks | x | |  |  |
 | Creation Date |  | x |  |  | 
 
+
+***
 
 
 **Recommended endpoint structure**
@@ -122,6 +132,10 @@
 * It is also fine to use single /search?types=tracks,albums,artists endpoint by adding types parameter to the request:
    * {baseUrl}/search?types=tracks&track={trackTitle}&....
    * {baseUrl}/search?types=tracks,albums,artists&track={trackTitle}&....
+
+
+***
+
 
 **Data feeds**
 If a data dump is used, the file should be regenerated at least every 24 hours. Linkfire will then download the file and search it locally.
