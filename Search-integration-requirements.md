@@ -105,7 +105,7 @@ If the external service has the option of linking directly to playlists the foll
 | By AlbumId | {baseUrl}/search/tracks?albumId={albumId} |  |  | x |  |  |
 | By ArtistId | {baseUrl}/search/tracks?artistId={artistId} |  |  | x |  |  |
 | |  |  |  |  |  |  |
-| |  |  |  |  |  |  |
+
 | **SearchAlbum** |  |  |  |  |  |  |
 |* By AlbumTitle/ArtistName | {baseUrl}/search/albums?album={albumTitle}&artist={artistName?} | x |  |  |  |  |  |
 |* By TrackTitle/AlbumTitle/ArtistName |  | x |  |  |  |  |
