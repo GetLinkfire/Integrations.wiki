@@ -92,10 +92,10 @@ If the external service has the option of linking directly to playlists the foll
 **Recommended endpoint structure**
 >The following are Linkfire recommendations to g
 
-| Description | Sample  | Mandatory   | Highly recommended   | Optional   | Mandatory Params   | Highly recommended Params    |
-| :-----------------     | :----------------------     | :---------: | :------------------: | :--------: |:--------: |:--------: |
+| Description | Mandatory   | Highly recommended   | Optional   | Mandatory Params   | Highly recommended Params    |
+| :-----------------     | :---------: | :------------------: | :--------: |:--------: |:--------: |
 | **SearchTrack** |  |  |  |  |  |  |
-| By TrackTitle/AlbumTitle/ArtistName | {baseUrl}/search/tracks?track={trackTitle}&album={albumTitle?}&artist={artistName?} | x |  |  |
+| {baseUrl}/search/tracks?track={trackTitle}&album={albumTitle?}&artist={artistName?} | x |  |  |
 | By Id | {baseUrl}/search/tracks?isrc={isrc} |  | x |  |  |  |
 | By ISRC | {baseUrl}/search/tracks?isrc={isrc} |  | x |  |  |  |
 | By Ids | {baseUrl}/search/tracks?ids={ids} |  | x |  |  |  |
@@ -105,7 +105,6 @@ If the external service has the option of linking directly to playlists the foll
 | By AlbumId | {baseUrl}/search/tracks?albumId={albumId} |  |  | x |  |  |
 | By ArtistId | {baseUrl}/search/tracks?artistId={artistId} |  |  | x |  |  |
 | |  |  |  |  |  |  |
-
 | **SearchAlbum** |  |  |  |  |  |  |
 |* By AlbumTitle/ArtistName | {baseUrl}/search/albums?album={albumTitle}&artist={artistName?} | x |  |  |  |  |  |
 |* By TrackTitle/AlbumTitle/ArtistName |  | x |  |  |  |  |
