@@ -9,7 +9,7 @@
 
 
 **Artist page:** 
-If the external service has an artist page, the following data is necessary for each artist. The artist name should be searchable:
+> If the external service has an artist page, the following data is necessary for each artist. The artist name should be searchable:
 
 |     | Mandatory   | Highly recommended   | Optional   | If possible   |
 | :------        | :---------: | :------------------: | :--------: | :-----------: |
@@ -24,7 +24,7 @@ If the external service has an artist page, the following data is necessary for 
 
 
 **Album page:**
-If the external service has the option to link to albums, the following data should be provided for each album. Combination of album and artist name should be searchable:
+>If the external service has the option to link to albums, the following data should be provided for each album. Combination of album and artist name should be searchable:
 
 |     | Mandatory   | Highly recommended   | Optional   | If possible   |
 | :------        | :---------: | :------------------: | :--------: | :-----------: |
@@ -49,7 +49,7 @@ If the external service has the option to link to albums, the following data sho
 
 
 **Track page**
-If the external service has the option of linking directly to tracks the following data should be provided for each track. Combination of artist name and track name should be searchable:
+>If the external service has the option of linking directly to tracks the following data should be provided for each track. Combination of artist name and track name should be searchable:
 
 |     | Mandatory   | Highly recommended   | Optional   | If possible   |
 | :------        | :---------: | :------------------: | :--------: | :-----------: |
@@ -73,7 +73,7 @@ If the external service has the option of linking directly to tracks the followi
 
 
 **Playlist page** 
-If the external service has the option of linking directly to playlists the following data should be provided for each playlist. Combination of playlist name, artist name and track name should be searchable:
+>If the external service has the option of linking directly to playlists the following data should be provided for each playlist. Combination of playlist name, artist name and track name should be searchable:
 
 |     | Mandatory   | Highly recommended   | Optional   | If possible   |
 | :------        | :---------: | :------------------: | :--------: | :-----------: |
@@ -90,7 +90,6 @@ If the external service has the option of linking directly to playlists the foll
 
 
 **Recommended endpoint structure**
->The following are Linkfire recommendations to g
 
 | Description | Mandatory   | Highly recommended   | Optional   | Mandatory Params   | Optional Params    |
 | :-----------------     | :---------: | :------------------: | :--------: |:--------: |:--------: |
