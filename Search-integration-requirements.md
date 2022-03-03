@@ -86,7 +86,6 @@
 | Artwork: Same as artwork for Albums/Tracks | x | |  |  |
 | Creation Date |  | x |  |  | 
 
-**Page is getting updated**
 
 
 **Recommended endpoint structure**
