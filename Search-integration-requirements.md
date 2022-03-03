@@ -84,14 +84,7 @@ If the external service has the option of linking directly to playlists the foll
 | Tracklist: List of Artist & Track names | x |  |  |  |
 | Creator | x |  |  |  |
 | Artwork: Same as artwork for Albums/Tracks | x | |  |  |
-| Creation Date |  | x |  |  |
-
-
-|     | Mandatory   | Highly recommended   | Optional   | If possible   |
-| :------        | :---------: | :------------------: | :--------: | :-----------: |
-| Playlist name |  |  |  |  |  
-| * Playlist name | x |  |  |  |  
-| ** Playlist name | x |  |  |  |  
+| Creation Date |  | x |  |  | 
 
 
 If the data is made available by API, there should be a filtering option to at least filter albums by artist and album name, and tracks by track name and artist name. 
