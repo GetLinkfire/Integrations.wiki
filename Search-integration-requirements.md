@@ -18,6 +18,7 @@ If the external service has an artist page, the following data is necessary for 
 | Web Url _(only if not composed by common structure and id)_ | x |  |  |  |  |
 | Mobile url _(if app available and can’t be composed by id)_ | x |  |  |  |  |
 | Genre as an array of string values |  | x |  |  |  |
+| Artist popularity Popularity indication |  | x |  |  |  |
 | Artist image url |  | x |  |  |  |
 | International Artist name |  |  |  | x |
 
@@ -34,9 +35,11 @@ If the external service has the option to link to albums, the following data sho
 | Label | x |  |  |  |
 | Release date | x |  |  |  |
 | List of available countries (if geographically limited) 2 digit iso code | x |  |  |  |
+| Search top albums per artist id |  | x |  |  |
 | Release country |  | x |  |  |
 | Genre as an array of string values |  | x |  |  |
 | Upc code. _(We support a 12 Digit UPC-A code)_ |  | x |  |  |
+| Album Popularity indication |  |  | x |  |
 | Number of tracks |  |  | x |  |
 | Length of album (total number of seconds for all tracks) |  |  | x |  |
 | Samples (optional): Sample Track URl |  |  | x |  |
@@ -56,10 +59,12 @@ If the external service has the option of linking directly to tracks the followi
 | Label | x |  |  |  |
 | Web url | x |  |  |  |
 | List of available countries (if geographically limited) 2 digit iso code | x |  |  |  |
+| Search top tracks per artist id |  | x |  |  |
 | Album name |  | x |  |  |
 | ISRC code |  | x |  |  |
 | UPC code |  | x |  |  |
 | Genre as an array of string values |  | x |  |  |
+| Track Popularity indication |  |  | x |  |
 | Tracklength |  |  | x |  |
 | Sample url |  |  | x |  |
 | Artwork url (if possible min. 320x320) |  |  | x |  |
