@@ -86,9 +86,11 @@ If the external service has the option of linking directly to playlists the foll
 | Artwork: Same as artwork for Albums/Tracks | x | |  |  |
 | Creation Date |  | x |  |  | 
 
+**Page is getting updated**
 
-**Search endpoint requirements**
-The following are Linkfire recommendations to g
+
+**Recommended endpoint structure**
+>The following are Linkfire recommendations to g
 
 |     | Mandatory   | Highly recommended   | Optional   | If possible   |
 | :------        | :---------: | :------------------: | :--------: | :-----------: |
