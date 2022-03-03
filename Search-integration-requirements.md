@@ -95,27 +95,34 @@ If the external service has the option of linking directly to playlists the foll
 | Description | Mandatory   | Highly recommended   | Optional   | Mandatory Params   | Optional Params    |
 | :-----------------     | :---------: | :------------------: | :--------: |:--------: |:--------: |
 | **SearchTrack** |  |  |  |  |  |  |
-| {baseUrl}/search/tracks?track={trackTitle}&album={albumTitle?}&artist={artistName?} | x | track | album,artist |
-| By Id | {baseUrl}/search/tracks?isrc={isrc} |  | x |  |  |  |
-| By ISRC | {baseUrl}/search/tracks?isrc={isrc} |  | x |  |  |  |
-| By Ids | {baseUrl}/search/tracks?ids={ids} |  | x |  |  |  |
-| By ISRCs | {baseUrl}/search/tracks?isrc={isrcs} |  |  | x |  |  |
-| By AlbumTitle/ArtistName | {baseUrl}/search/tracks?album={albumTitle}&artist={artistName?} |  |  | x |  |  |
-| By ArtistName | {baseUrl}/search/tracks?artist={artistName} |  |  | x |  |  |
-| By AlbumId | {baseUrl}/search/tracks?albumId={albumId} |  |  | x |  |  |
-| By ArtistId | {baseUrl}/search/tracks?artistId={artistId} |  |  | x |  |  |
+| {baseUrl}/search/tracks?track={trackTitle}&album={albumTitle?}&artist={artistName?} | x | |  | track | album, artist|
+| {baseUrl}/search/tracks?id={id} |  | x |  |  |  |
+| {baseUrl}/search/tracks?isrc={isrc} |  | x |  |  |  |
+| {baseUrl}/search/tracks?ids={ids} |  | x |  |  |  |
+| {baseUrl}/search/tracks?isrc={isrcs} |  |  | x |  |  |
+| {baseUrl}/search/tracks?album={albumTitle}&artist={artistName?} |  |  | x | track | album, artist |
+| {baseUrl}/search/tracks?artist={artistName} |  |  | x |  |  |
+| {baseUrl}/search/tracks?albumId={albumId} |  |  | x |  |  |
+| {baseUrl}/search/tracks?artistId={artistId} |  |  | x |  |  |
 | |  |  |  |  |  |  |
 | **SearchAlbum** |  |  |  |  |  |  |
-|* By AlbumTitle/ArtistName | {baseUrl}/search/albums?album={albumTitle}&artist={artistName?} | x |  |  |  |  |  |
-|* By TrackTitle/AlbumTitle/ArtistName |  | x |  |  |  |  |
+| {baseUrl}/search/albums?album={albumTitle}&artist={artistName?} | x |  |  |  | album | artist |
+| {baseUrl}/search/albums?id={id}  |  | x |  |  |  |
+| {baseUrl}/search/albums?upc={upc}  |  | x |  |  |  |
+| {baseUrl}/search/albums?ids={ids}  |  | x |  |  |  |
+| {baseUrl}/search/albums?upc={upcs} |  | x |  |  |  |
+| {baseUrl}/search/albums?artistid={artistId}  |  |  | x |  |  |
+| {baseUrl}/search/albums?artist={artistName}  |  |  | x |  |  |
+| |  |  |  |  |  |  |
+| **SearchArtist** |  |  |  |  |  |  |
+| {baseUrl}/search/artists?artist={artistName} | x |  |  |  | | |
+| {baseUrl}/search/artists?id={id}  |  | x |  |  |  |
+| {baseUrl}/search/artists?ids={ids}  |  | x |  |  |  |
 
-If the data is made available by API, there should be a filtering option to at least filter albums by artist and album name, and tracks by track name and artist name. 
-
-To lookup artists there should be an option to filter by artist name. It's highly recommended to be able to limit results by isrc or upc codes and have the catalog available in english as well.
-
-Finally, Linkfire needs a way to look up links from an original url. This can be done by either providing a service that can translate a url to a result or if it is possible to resolve the id of the item from the url schema Linkfire can extract the id and lookup based on that.
-
-**Spotify Example**
-E.g. https://open.spotify.com/track/7wqSzGeodspE3V6RBD5W8Lfrom Spotify’s url we can resolve that the item is a track and the id of the track is 7wqSzGeodspE3V6RBD5W8L. Linkfire will then through the Spotify api lookup the track based on that id.
+**Notes to Recommended endpoint structure:**
+* It would be nice to support offset & limit params for search endpoints.
+* It is also fine to use single /search?types=tracks,albums,artists endpoint by adding types parameter to the request:
+   * {baseUrl}/search?types=tracks&track={trackTitle}&....
+   * {baseUrl}/search?types=tracks,albums,artists&track={trackTitle}&....
 
 If a data dump is used, the file should be regenerated at least every 24 hours. Linkfire will then download the file and search it locally.
