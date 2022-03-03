@@ -92,13 +92,16 @@ If the external service has the option of linking directly to playlists the foll
 **Recommended endpoint structure**
 >The following are Linkfire recommendations to g
 
-|     | Example query                    | Mandatory   | Highly recommended   | Optional   | If possible   |
+|                    | Example query                    | Mandatory   | Highly recommended   | Optional   | If possible   |
 | :--------------     | :---------:| :---------: | :------------------: | :--------: | :-----------: |
 | **SearchTrack** |  |  |  |  |
 |* By TrackTitle/AlbumTitle/ArtistName | {baseUrl}/search/tracks?track={trackTitle}&album={albumTitle?}&artist={artistName?} | x |  |  |
 |* By TrackTitle/AlbumTitle/ArtistName |  |  |  |  |
 |* By TrackTitle/AlbumTitle/ArtistName |  |  |  |  |
 |* By TrackTitle/AlbumTitle/ArtistName |  |  |  |  |
+|* By TrackTitle/AlbumTitle/ArtistName |  |  |  |  |
+| **SearchAlbum** |  |  |  |  |
+|* By AlbumTitle/ArtistName | {baseUrl}/search/albums?album={albumTitle}&artist={artistName?} | x |  |  |
 |* By TrackTitle/AlbumTitle/ArtistName |  |  |  |  |
 
 If the data is made available by API, there should be a filtering option to at least filter albums by artist and album name, and tracks by track name and artist name. 
