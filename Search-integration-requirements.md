@@ -114,7 +114,7 @@
 | {baseUrl}/search/tracks?artistId={artistId} |  |  | x |  |  |
 | |  |  |  |  |  |  |
 | **SearchAlbum** |  |  |  |  |  |  |
-| {baseUrl}/search/albums?album={albumTitle}&artist={artistName?} | x |  |  |  | album | artist |
+| {baseUrl}/search/albums?album={albumTitle}&artist={artistName?} | x |  |  | album | artist | 
 | {baseUrl}/search/albums?id={id}  |  | x |  |  |  |
 | {baseUrl}/search/albums?upc={upc}  |  | x |  |  |  |
 | {baseUrl}/search/albums?ids={ids}  |  | x |  |  |  |
