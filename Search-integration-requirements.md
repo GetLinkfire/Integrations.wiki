@@ -42,7 +42,7 @@
 | Search top albums per artist id |  | x |  |  |
 | Release country |  | x |  |  |
 | Genre as an array of string values |  | x |  |  |
-| Upc code. _(We support a 12 Digit UPC-A code)_ |  | x |  |  |
+| Upc code |  | x |  |  |
 | Album Popularity indication |  |  | x |  |
 | Number of tracks |  |  | x |  |
 | Length of album (total number of seconds for all tracks) |  |  | x |  |
