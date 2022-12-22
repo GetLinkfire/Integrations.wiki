@@ -38,7 +38,7 @@
 | Web url | x |  |  |  |
 | Label | x |  |  |  |
 | Release date | x |  |  |  |
-| List of available countries (if geographically limited) 2 digit iso code | x |  |  |  |
+| List of available countries (if geographically limited) 2 digit iso code |  | x |  |  |
 | Search top albums per artist id |  | x |  |  |
 | Release country |  | x |  |  |
 | Genre as an array of string values |  | x |  |  |
@@ -64,7 +64,7 @@
 | Artist name | x |  |  |  |
 | Label | x |  |  |  |
 | Web url | x |  |  |  |
-| List of available countries (if geographically limited) 2 digit iso code | x |  |  |  |
+| List of available countries (if geographically limited) 2 digit iso code |  | x |  |  |
 | Search top tracks per artist id |  | x |  |  |
 | Album name |  | x |  |  |
 | ISRC code |  | x |  |  |
