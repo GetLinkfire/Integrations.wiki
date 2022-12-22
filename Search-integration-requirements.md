@@ -17,12 +17,12 @@
 | :------        | :---------: | :------------------: | :--------: | :-----------: |
 | Artist name | x |  |  |  |  |
 | Internal Id | x |  |  |  |  |
-| Web Url _(only if not composed by common structure and id)_ | x |  |  |  |  |
 | Mobile url _(if app available and can’t be composed by id)_ | x |  |  |  |  |
 | Genre as an array of string values |  | x |  |  |  |
 | Artist Popularity indication |  | x |  |  |  |
 | Artist image url |  | x |  |  |  |
 | International Artist name |  |  |  | x |
+| Mobile url |  |  |  | x |
 
 
 ***
