@@ -10,11 +10,11 @@ Draft - TBC
 | Currency |  | x |  |  |  |
 | Product type (t-shirt, Hoodie etc) |  | x |  |  |  |
 | Product description |  | x |  |  |  |
-| Variant title / Size |  | x |  |  |  |
 | iso_codes / available markets |  | x |  |  |  |
 | Product availability in the warehouse |  | x |  |  |  |
 | Some sort of popularity score/prioritisation tag |  | x |  |  |  |
 | Quantity sold |  | x |  |  |  |
+| Variant title / Size |  |  | x |  |  |
 | Discount / special offers information |  |  | x |  |  |
 | last_updated |  |  | x |  |  |
 | Internal artist id |  |  | x |  |  |
