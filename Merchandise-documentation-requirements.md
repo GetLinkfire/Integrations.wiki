@@ -5,10 +5,10 @@ Draft - TBC
 | Artist name | x |  |  |  |  |
 | Product url | x |  |  |  |  |
 | Image url | x |  |  |  |  |
-| Product type (t-shirt, Hoodie etc) |  | x |  |  |  |
-| Price |  | x |  |  |  |
+| Price | x |  |  |  |  |
+| Product name | x |  |  |  |  |
 | Currency |  | x |  |  |  |
-| Product name |  | x |  |  |  |
+| Product type (t-shirt, Hoodie etc) |  | x |  |  |  |
 | Product description |  | x |  |  |  |
 | Variant title / Size |  | x |  |  |  |
 | iso_codes / available markets |  | x |  |  |  |
