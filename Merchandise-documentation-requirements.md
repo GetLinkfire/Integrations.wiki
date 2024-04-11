@@ -13,9 +13,8 @@ Draft - TBC
 | Variant title / Size |  | x |  |  |  |
 | iso_codes / available markets |  | x |  |  |  |
 | Product availability in the warehouse |  | x |  |  |  |
-| Some sort of popularity score/tag |  | x |  |  |  |
+| Some sort of popularity score/prioritisation tag |  | x |  |  |  |
 | Quantity sold |  | x |  |  |  |
-| Discount / special offers information |  | x |  |  |  |
 | Discount / special offers information |  |  | x |  |  |
 | last_updated |  |  | x |  |  |
 | Internal artist id |  |  | x |  |  |
