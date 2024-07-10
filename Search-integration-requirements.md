@@ -1,10 +1,10 @@
 ## All
 
-**Internal Id:** Internal ID used for de-duplication and generating urls if possible
+**Internal Id:** Internal ID used for de-duplication
 
 **Web url:** Required, If we can't compose the url from the Internal ID
 
-**Mobile url:** mobile url only required if different from the Web url. meaning, if they have an app that requires a specific schema.
+**Mobile url:** mobile url only required if different from the 'Destination url'. meaning, if they have an app that requires a specific schema.
 
 
 
@@ -91,6 +91,7 @@
 | Tracklist: List of Artist & Track names | x |  |  |  |
 | Creator | x |  |  |  |
 | Artwork: Same as artwork for Albums/Tracks | x | |  |  |
+| Destination url | x |  |  |  |
 | Number of tracks |  | x |  |  |
 | Creation Date |  | x |  |  | 
 
