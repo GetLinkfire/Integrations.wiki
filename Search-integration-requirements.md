@@ -17,10 +17,10 @@
 | :------        | :---------: | :------------------: | :--------: | :-----------: |
 | Artist name | x |  |  |  |  |
 | Internal Id | x |  |  |  |  |
-| Mobile url _(if app available and can’t be composed by id)_ | x |  |  |  |  |
+| Destination url | x |  |  |  |  |
 | Genre as an array of string values |  | x |  |  |  |
 | Artist Popularity indication |  | x |  |  |  |
-| Artist image url |  | x |  |  |  |
+| Artist artwork url |  | x |  |  |  |
 | International Artist name |  |  |  | x |
 | Mobile url |  |  |  | x |
 
@@ -35,19 +35,19 @@
 | Album name | x |  |  |  |  
 | Internal Id | x |  |  |  |  |
 | Artist name | x |  |  |  |
-| Web url | x |  |  |  |
-| Label | x |  |  |  |
-| Release date | x |  |  |  |
+| Destination url | x |  |  |  |
+| Artwork url (if possible min. 320x320) |  | x |  |  |
 | List of available countries (if geographically limited) 2 digit iso code |  | x |  |  |
 | Search top albums per artist id |  | x |  |  |
-| Release country |  | x |  |  |
+| Release date |  | x |  |  |
 | Genre as an array of string values |  | x |  |  |
 | Upc code |  | x |  |  |
 | Album Popularity indication |  |  | x |  |
 | Number of tracks |  |  | x |  |
+| Label |  |  | x |  |
 | Length of album (total number of seconds for all tracks) |  |  | x |  |
 | Samples (optional): Sample Track URl |  |  | x |  |
-| Artwork url (if possible min. 320x320) |  |  | x |  |
+| Release country |  |  | x |  |
 | Mobile url |  |  |  | x |
 
 
@@ -62,8 +62,7 @@
 | Track name | x |  |  |  |  
 | Internal Id | x |  |  |  |
 | Artist name | x |  |  |  |
-| Label | x |  |  |  |
-| Web url | x |  |  |  |
+| Destination url | x |  |  |  |
 | List of available countries (if geographically limited) 2 digit iso code |  | x |  |  |
 | Search top tracks per artist id |  | x |  |  |
 | Album name |  | x |  |  |
@@ -71,6 +70,7 @@
 | UPC code |  | x |  |  |
 | Genre as an array of string values |  | x |  |  |
 | Track Popularity indication |  |  | x |  |
+| Label |  |  | x |  |
 | Tracklength |  |  | x |  |
 | Sample url |  |  | x |  |
 | Artwork url (if possible min. 320x320) |  |  | x |  |
@@ -88,10 +88,10 @@
 | Playlist name | x |  |  |  |  
 | Internal Id | x |  |  |  |
 | Playlist Source: Source URL | x |  |  |  |
-| Number of tracks | x |  |  |  |
 | Tracklist: List of Artist & Track names | x |  |  |  |
 | Creator | x |  |  |  |
 | Artwork: Same as artwork for Albums/Tracks | x | |  |  |
+| Number of tracks |  | x |  |  |
 | Creation Date |  | x |  |  | 
 
 
@@ -128,7 +128,7 @@
 | {baseUrl}/search/artists?ids={ids}  |  | x |  |  |  |
 
 **Notes to Recommended endpoint structure:**
-* It would be nice to support offset & limit params for search endpoints.
+* It would be good to support offset & limit params for search endpoints.
 * It is also fine to use single /search?types=tracks,albums,artists endpoint by adding types parameter to the request:
    * {baseUrl}/search?types=tracks&track={trackTitle}&....
    * {baseUrl}/search?types=tracks,albums,artists&track={trackTitle}&....
@@ -139,3 +139,6 @@
 
 **Data feeds**
 If a data dump is used, the file should be regenerated at least every 24 hours. Linkfire will then download the file and search it locally.
+Preferred solution is:
+* S3 bucket replication
+* FTP
