@@ -154,3 +154,72 @@ The track fields are similar to the release fields but more focused on the track
 ## Podcast Metadata Requirements
 
 TBD
+
+## Requirements Summary
+
+The following table summarizes the general requirements for each entity type:
+
+### Music Artist Fields
+
+See the [Music Metadata Requirements](#music-metadata-requirements) section for more information.
+
+| Field | Description | Required |
+| --- | --- | :---: |
+| Additional IDs | A list of additional identifiers known for the artist. | |
+| Aliases | Additional names for the artist. | |
+| Artwork | URL to the artist's artwork. | |
+| Countries | List of countries where the artist is available. | ✔ |
+| Destination URL | The URL that the user should be redirected to when clicking on the artist. | ✔ |
+| Discography | A list of artist albums and track names. | |
+| Genres | List of genres the artist is associated with. | |
+| ID | Unique identifier for the artist. | ✔ |
+| Labels | List of music labels that the artist is associated with. | |
+| Name | The name of the artist. | ✔ |
+| Popularity | Popularity indication for the artist. | |
+
+### Music Release Fields
+
+See the [Music Metadata Requirements](#music-metadata-requirements) section for more information.
+
+| Field | Description | Required |
+| --- | --- | :---: |
+| Additional IDs | A list of additional identifiers known for the release. | |
+| Aliases | Additional names for the release. | |
+| Artwork | URL to the release's artwork. | |
+| Artists | List of artists associated with the release. | ✔ |
+| CleanName | The release title without any additional information. | |
+| Countries | List of countries where the release is available. | ✔ |
+| Destination URL | The URL that the user should be redirected to when clicking on the release. | ✔ |
+| Duration | The total length of the release in seconds. | |
+| EditionName | The edition, version, or any other additional information which is not helpful for search but can be used for display purposes. | |
+| Genres | List of genres associated with the release. | |
+| ID | Unique identifier for the release. | ✔ |
+| Labels | List of music labels associated with the release. | |
+| Name | The name of the release. | ✔ |
+| Original Release Date | The date the release was published first. | |
+| Sample | Sample URL for the release. | |
+| Street Date | The date the release is available for purchase or streaming. | |
+| Type | The type of the release. | |
+| UPC | The UPC of the release. | |
+
+### Music Track Fields
+
+See the [Music Metadata Requirements](#music-metadata-requirements) section for more information.
+
+| Field | Description | Required |
+| --- | --- | :---: |
+| Additional IDs | A list of additional identifiers known for the track. | |
+| Aliases | Additional names for the track. | |
+| Artwork | URL to the track's artwork. | |
+| Artists | List of artists associated with the track. | |
+| CleanName | The track title without any additional information. | |
+| Countries | List of countries where the track is available. | |
+| Destination URL | The URL that the user should be redirected to when clicking on the track. | ✔ |
+| Duration | The length of the track in seconds. | |
+| EditionName | The edition, version, or any other additional information which is not helpful for search but can be used for display purposes. | |
+| Genres | List of genres associated with the track. | |
+| ID | Unique identifier for the track. | ✔ |
+| ISRC | The ISRC of the track. | |
+| Name | The name of the track. | ✔ |
+| Release | The release that the track is associated with. | ✔ |
+| Sample | The Sample URL for the track. | |
