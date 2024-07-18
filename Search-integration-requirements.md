@@ -98,11 +98,11 @@ Linkfire supports different data feed delivery methods. The preferred way is to 
 * 3rd Party SFTP to Linkfire
 * Linkfire PULLs from 3rd Party to S3
 
-## Music Metadata Requirements
+# Music Metadata Requirements
 
 The following sections specify the additional fields supported by Linkfire for each entity type in the music industry. Integration may support only some entity types and only some things.
 
-### Artist
+## Artist
 
 > [!IMPORTANT]
 > By default, the artist countries are defined by the service countries' availability or direct artist country availability. Artist countries are not calculated by combining data from their albums and tracks.
@@ -112,7 +112,7 @@ The following sections specify the additional fields supported by Linkfire for e
 * `Labels` - List of music labels that the artist is associated with. Labels help to provide more consistent search results across integrations for artists with the same name.
 * `Popularity` - Popularity indication for the artist. It can be represented as several followers, monthly listeners, or any other popularity metric. Popularity helps to sort search results by relevance and can be a tiebreaker for artists with the same name.
 
-### Release
+## Release
 
 In the music industry context, a release can be an album, single, EP, or any other music release. The following fields are recommended for each release:
 
@@ -134,7 +134,7 @@ In the music industry context, a release can be an album, single, EP, or any oth
 > [!IMPORTANT]
 > In general, `UPC` doesn't guarantee it's the same across integrations, as it can be different for the same release in different territories. Therefore, Linkfire can use it as a hint to find the release but not as a unique identifier.
 
-### Track
+## Track
 
 The track fields are similar to the release fields but more focused on the track itself. A field unavailable for tracks can be taken from the parent release.
 
@@ -151,15 +151,15 @@ The track fields are similar to the release fields but more focused on the track
 > [!IMPORTANT]
 > Unlike `UPC` for releases, `ISRC` is unique for the track and treated as a unique identifier for the track.
 
-## Podcast Metadata Requirements
+# Podcast Metadata Requirements
 
 TBD
 
-## Requirements Summary
+# Requirements Summary
 
 The following table summarizes the general requirements for each entity type:
 
-### Music Artist Fields
+## Music Artist Fields
 
 See the [Music Metadata Requirements](#music-metadata-requirements) section for more information.
 
@@ -177,7 +177,7 @@ See the [Music Metadata Requirements](#music-metadata-requirements) section for 
 | Name | The name of the artist. | ✔ |
 | Popularity | Popularity indication for the artist. | |
 
-### Music Release Fields
+## Music Release Fields
 
 See the [Music Metadata Requirements](#music-metadata-requirements) section for more information.
 
@@ -202,7 +202,7 @@ See the [Music Metadata Requirements](#music-metadata-requirements) section for 
 | Type | The type of the release. | |
 | UPC | The UPC of the release. | |
 
-### Music Track Fields
+## Music Track Fields
 
 See the [Music Metadata Requirements](#music-metadata-requirements) section for more information.
 
