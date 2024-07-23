@@ -151,10 +151,6 @@ The track fields are similar to the release fields but more focused on the track
 > [!IMPORTANT]
 > Unlike `UPC` for releases, `ISRC` is unique for the track and treated as a unique identifier for the track.
 
-# Podcast Metadata Requirements
-
-TBD
-
 # Requirements Summary
 
 The following table summarizes the general requirements for each entity type:
@@ -223,3 +219,7 @@ See the [Music Metadata Requirements](#music-metadata-requirements) section for 
 | Name | The name of the track. | ✔ |
 | Release | The release that the track is associated with. | ✔ |
 | Sample | The Sample URL for the track. | |
+
+# Podcast Metadata Requirements
+
+TBD
