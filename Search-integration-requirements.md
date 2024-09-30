@@ -196,7 +196,7 @@ See the [Music Metadata Requirements](#music-metadata-requirements) section for 
 | Sample | Sample URL for the release. | |
 | Street Date | The date the release is available for purchase or streaming. | |
 | Type | The type of the release. | |
-| UPC | The UPC of the release. | |
+| UPC | The UPC of the release. | ✔ |
 
 ## Music Track Fields
 
@@ -215,7 +215,7 @@ See the [Music Metadata Requirements](#music-metadata-requirements) section for 
 | EditionName | The edition, version, or any other additional information which is not helpful for search but can be used for display purposes. | |
 | Genres | List of genres associated with the track. | |
 | ID | Unique identifier for the track. | ✔ |
-| ISRC | The ISRC of the track. | |
+| ISRC | The ISRC of the track. | ✔ |
 | Name | The name of the track. | ✔ |
 | Release | The release that the track is associated with. | ✔ |
 | Sample | The Sample URL for the track. | |
